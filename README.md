@@ -1,10 +1,10 @@
-# Merhaba, ben Akın! 👋
+# Merhaba ben Akın
 
 Bursa Uludağ Üniversitesi Bilgisayar Mühendisliği 1. sınıf öğrencisiyim. Kendimi ai agent, 3D modelleme ve C dili üzerinde geliştiriyorum.
 
 ---
 
-### 🚀 Hakkımda
+### Hakkımda
 -  **Eğitim:** Bursa Uludağ Üniversitesi – Bilgisayar Mühendisliği 1. Sınıf Öğrencisi
 -  **Üzerinde Çalıştığım Alanlar:** C Programlama, Algoritmalar, Temel Web Geliştirme (HTML/CSS)
 -  **Kullandığım Araçlar:** VS Code, Code::Blocks, Blender, Git & GitHub
@@ -12,7 +12,7 @@ Bursa Uludağ Üniversitesi Bilgisayar Mühendisliği 1. sınıf öğrencisiyim.
 
 ---
 
-### 🧰 Diller ve Teknolojiler
+###  Diller ve Teknolojiler
 <p align="left">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -22,5 +22,5 @@ Bursa Uludağ Üniversitesi Bilgisayar Mühendisliği 1. sınıf öğrencisiyim.
 
 ---
 
-### 📫 Bana Ulaşın
+###  Bana Ulaşmak için
 - **E-posta:** akinataakinata@gmail.com
