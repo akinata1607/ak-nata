@@ -1,0 +1,2 @@
+# ak-nata
+kendim hakkında
