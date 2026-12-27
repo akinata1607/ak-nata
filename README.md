@@ -1,14 +1,14 @@
 # Merhaba, ben Akın! 👋
 
-Bursa Uludağ Üniversitesi Bilgisayar Mühendisliği öğrencisiyim. Algoritma tasarımı, web geliştirme ve 3D modelleme üzerine çalışıyor; sürekli yeni şeyler deneyip öğrenmeye odaklanıyorum.
+Bursa Uludağ Üniversitesi Bilgisayar Mühendisliği 1. sınıf öğrencisiyim. Kendimi ai agent, 3D modelleme ve C dili üzerinde geliştiriyorum.
 
 ---
 
 ### 🚀 Hakkımda
-- 🎓 **Eğitim:** Bursa Uludağ Üniversitesi – Bilgisayar Mühendisliği 1. Sınıf Öğrencisi
-- 💻 **Üzerinde Çalıştığım Alanlar:** C Programlama, Algoritmalar, Temel Web Geliştirme (HTML/CSS)
-- 🛠️ **Kullandığım Araçlar:** VS Code, Code::Blocks, Blender, Git & GitHub
-- 🎯 **İlgi Alanlarım:** 3D Modelleme, Oyun Geliştirme/Sunucu Yönetimi, Satranç, Masa Tenisi
+-  **Eğitim:** Bursa Uludağ Üniversitesi – Bilgisayar Mühendisliği 1. Sınıf Öğrencisi
+-  **Üzerinde Çalıştığım Alanlar:** C Programlama, Algoritmalar, Temel Web Geliştirme (HTML/CSS)
+-  **Kullandığım Araçlar:** VS Code, Code::Blocks, Blender, Git & GitHub
+-  **İlgi Alanlarım:** 3D Modelleme, Oyun Geliştirme/Sunucu Yönetimi, Satranç, Masa Tenisi
 
 ---
 
